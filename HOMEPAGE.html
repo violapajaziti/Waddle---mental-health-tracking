@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Waddle - Mental Wellness</title>
+    <link rel="stylesheet" href="homepage.css" />
+  </head>
+  <body>
+    <div class="container">
+      <aside class="sidebar">
+        <div class="logo">
+          <spanhttps: class="penguin-logo"> 
+            <img src="https://github.com/violapajaziti/Waddle---mental-health-tracking/blob/main/image/penguin%20with%20flowers.png?raw=true" alt="cute" width="100" >
+          </span>
+          <h2>Waddle<span>♡</span></h2>
+          <p>Your safe little space</p>
+        </div>
+
+        <nav>
+          <button class="nav-btn active" onclick="showPage('home', this)">
+            ⌂ Home
+          </button>
+          <button class="nav-btn" onclick="showPage('journal', this)">
+            ▤ Journal
+          </button>
+          <button class="nav-btn" onclick="showPage('stats', this)">
+            ▥ My Mood
+          </button>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <span>♡ Take care of yourself!</span>
+          
+        </div>
+      </aside>
+
+      <main class="main-content">
+        <section id="home" class="page active-page">
+          <div class="welcome">
+            <div>
+              <p class="small-title">YOUR DAILY CHECK-IN</p>
+              <h1>Hello, friend! <span>♡</span></h1>
+              <p>Every day is a new chance to take care of yourself.</p>
+            </div>
+            <div class="date" id="todayDate"></div>
+          </div>
+
+          <div class="hero">
+            <div class="hero-text">
+              <h2>How are you feeling today?</h2>
+              <p>Your feelings matter. Take a moment for yourself.</p>
+            </div>
+            
+          </div>
+
+          <div class="mood-card">
+            <h2>Choose your mood</h2>
+
+            <div class="mood-options">
+              <button class="mood" onclick="selectMood('Happy', '😊', this)">
+                <span>😊</span>
+                Happy
+              </button>
+
+              <button class="mood" onclick="selectMood('Calm', '😌', this)">
+                <span>😌</span>
+                Calm
+              </button>
+
+              <button class="mood" onclick="selectMood('Okay', '😐', this)">
+                <span>😐</span>
+                Okay
+              </button>
+
+              <button class="mood" onclick="selectMood('Sad', '😔', this)">
+                <span>😔</span>
+                Sad
+              </button>
+
+              <button class="mood" onclick="selectMood('Anxious', '😟', this)">
+                <span>😟</span>
+                Anxious
+              </button>
+            </div>
+
+            <button class="primary-btn" onclick="saveMood()">
+              Save my mood ♡
+            </button>
+            <p id="moodMessage"></p>
+          </div>
+
+          <div class="bottom-cards">
+            <div class="info-card">
+              <span class="card-icon">🌷</span>
+              <div>
+                <h3>A little reminder</h3>
+                <p>You don't have to be perfect every day.</p>
+              </div>
+            </div>
+
+            <div class="info-card">
+              <span class="card-icon">🔥</span>
+              <div>
+                <h3>Your journey</h3>
+                <p id="entryCount">0 journal entries saved</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section id="journal" class="page">
+          <div class="page-heading">
+            <p class="small-title">YOUR PERSONAL SPACE</p>
+            <h1>My Journal <span>♡</span></h1>
+            <p>Write it down. Let it out. Feel a little lighter.</p>
+          </div>
+
+          <div class="journal-card">
+            <div class="journal-penguin">
+            <img src="https://github.com/violapajaziti/Waddle---mental-health-tracking/blob/main/image/penguin%20with%20clouds.png?raw=true" alt="cute" width="100" >
+
+            </div>
+
+            <h2>Let's talk about your day!</h2>
+
+            <label>How are you feeling?</label>
+
+            <select id="journalMood">
+              <option value="Happy">😊 Happy</option>
+              <option value="Calm">😌 Calm</option>
+              <option value="Okay">😐 Okay</option>
+              <option value="Sad">😔 Sad</option>
+              <option value="Anxious">😟 Anxious</option>
+            </select>
+
+            <label>What happened today?</label>
+
+            <textarea
+              id="journalText"
+              placeholder="Write whatever is on your mind..."
+            ></textarea>
+
+            <label>What made your day better?</label>
+
+            <div class="activities">
+              <label><input type="checkbox" value="Music" /> 🎵 Music</label>
+              <label
+                ><input type="checkbox" value="Friends" /> 👭 Friends</label
+              >
+              <label><input type="checkbox" value="Rest" /> 🌙 Rest</label>
+              <label
+                ><input type="checkbox" value="Exercise" /> 🏃 Exercise</label
+              >
+              <label><input type="checkbox" value="Family" /> 🏡 Family</label>
+              <label><input type="checkbox" value="Other" /> ✨ Other</label>
+            </div>
+
+            <button class="primary-btn" onclick="saveJournal()">
+              Save my entry ♡
+            </button>
+
+            <p id="journalMessage"></p>
+          </div>
+
+          <div class="quote">"It's okay to have days that are not okay." ♡</div>
+        </section>
+
+
+        <section id="stats" class="page">
+          <div class="page-heading">
+            <p class="small-title">LOOK HOW FAR YOU'VE COME</p>
+            <h1>Your Mood Diary <span>♡</span></h1>
+            <p>Every feeling is part of your journey.</p>
+          </div>
+
+          <div class="stats-card">
+            <h2>Your saved entries</h2>
+            <div class="big-number" id="totalEntries">0</div>
+            <p>Moments you've recorded</p>
+          </div>
+
+          <div class="history-card">
+            <h2>Recent journal entries</h2>
+            <div id="historyList">
+              <p class="empty-message">
+                Your journal is waiting for your first entry! 
+              </p>
+            </div>
+          </div>
+
+          <div class="quote stats-quote">
+            Small steps still move you forward. ♡
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="homepage.js"></script>
+  </body>
+</html>
