@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Edit Profile</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <img src="image//pengu_user.png" alt="user" width="70" />
+        <img src="image//emotions 1.png" alt="mood" width="80" />
+        <img src="image//home 1.png" alt="home" width="50" />
+        <img src="image//sketchbook 1.png" alt="journal" width="50" />
+        <img src="image//user 1.png" alt="user page" width="50" />
+        <img src="image//settings.png" alt="settings" width="50" />
+      </nav>
+    </header>
+    <a href="profile.html">
+      <button id="backButton" alt="back">Back</button>
+    </a>
+    <main>
+      <img src="image/edit profile.png" alt="edit profile" width="70" />
+      <h1>Edit Profile</h1>
+      <img src="image//photo edit.png" alt="user" width="100" />
+      <h4>Change your username:</h4>
+      <label for="username"
+        ><input
+          type="text"
+          id="username"
+          placeholder="This is what Waddle will call you"
+      /></label>
+      <h4>Status line:</h4>
+      <label for="status"
+        ><input
+          type="text"
+          id="status"
+          placeholder="E.g., 'I'm feeling great today!'"
+      /></label>
+      <h4>Change your password:</h4>
+      <label for="currentPassword"
+        ><input
+          type="password"
+          id="currentPassword"
+          placeholder="Current Password"
+      /></label>
+      <label for="newPassword"
+        ><input type="password" id="newPassword" placeholder="New Password"
+      /></label>
+      <label for="confirmPassword"
+        ><input
+          type="password"
+          id="confirmPassword"
+          placeholder="Confirm New Password"
+      /></label>
+      <button id="saveChanges">Save Changes</button>
+      <img src="image/penguin editing.png" alt="penguin editing" width="100" />
+    </main>
+
+    <!-- Pop up for save changes -->
+    <div class="popup" id="saveChangesPopup">
+      <h4>Waddle wants to make sure you want to save the changes!</h4>
+      <button id="save">Save</button>
+      <button id="cancel">Cancel</button>
+      <img src="image/penguin-happy.png" alt="penguin happy" width="100" />
+    </div>
+  </body>
+</html>
