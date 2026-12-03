@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Settings</title>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <img src="image//pengu_user.png" alt="user" width="70" />
+        <img src="image//emotions 1.png" alt="mood" width="80" />
+        <img src="image//home 1.png" alt="home" width="50" />
+        <img src="image//sketchbook 1.png" alt="journal" width="50" />
+        <img src="image//user 1.png" alt="user page" width="50" />
+        <img src="image//settings.png" alt="settings" width="50" />
+      </nav>
+    </header>
+    <a href="profile.html">
+      <button id="backButton" alt="back">Back</button>
+    </a>
+    <main>
+      <h1>Settings</h1>
+      <div id="notifications">
+        <img src="image/bell.png" alt="notifications" width="50" />
+        <h4>Notifications</h4>
+        <button onclick="toggleNotifications()" id="notificationButton">
+          <img src="image/button on.png" alt="button on" width="30" />
+        </button>
+      </div>
+      <div id="reminder">
+        <img src="image/clock.png" alt="reminder" width="50" />
+        <h4>Daily Reminders</h4>
+        <label for="reminderTime">Choose a reminder :</label>
+        <section id="reminderTime">
+          <input type="time" id="reminderTimeInput" name="reminderTime" />
+        </section>
+        <section id="reminderDays">
+          <label
+            ><input
+              type="checkbox"
+              id="monday"
+              name="reminderDays"
+              value="monday"
+            />
+            Monday</label
+          >
+          <label
+            ><input
+              type="checkbox"
+              id="tuesday"
+              name="reminderDays"
+              value="tuesday"
+            />
+            Tuesday</label
+          >
+          <label
+            ><input
+              type="checkbox"
+              id="wednesday"
+              name="reminderDays"
+              value="wednesday"
+            />
+            Wednesday</label
+          >
+          <label
+            ><input
+              type="checkbox"
+              id="thursday"
+              name="reminderDays"
+              value="thursday"
+            />
+            Thursday</label
+          >
+          <label
+            ><input
+              type="checkbox"
+              id="friday"
+              name="reminderDays"
+              value="friday"
+            />
+            Friday</label
+          >
+          <label
+            ><input
+              type="checkbox"
+              id="saturday"
+              name="reminderDays"
+              value="saturday"
+            />
+            Saturday</label
+          >
+          <label
+            ><input
+              type="checkbox"
+              id="sunday"
+              name="reminderDays"
+              value="sunday"
+            />
+            Sunday</label
+          >
+          <br />
+          <button id="saveReminderButton">Save Reminder</button>
+        </section>
+      </div>
+      <div id="lock pin">
+        <h4>Journal lock</h4>
+        <img src="image/security.png" alt="lock pin" width="50" />
+        <button onclick="toggleLockPin()" id="lockPinButton">
+          <img src="image/button off.png" alt="button off" width="30" />
+        </button>
+        <!--What appears when the Journal lock is turned on -->
+        <label for="newPin"
+          ><input type="password" id="newPin" placeholder="Enter your PIN"
+        /></label>
+        <label for="confirmPin"
+          ><input
+            type="password"
+            id="confirmPin"
+            placeholder="Confirm your PIN"
+        /></label>
+      </div>
+      <div id="change pin">
+        <h4>Change pin</h4>
+        <img src="image/key.png" alt="change pin" width="50" />
+        <section>
+          <label for="currentpin"
+            ><input type="password" id="currentpin" placeholder="Current PIN"
+          /></label>
+          <label for="newpin"
+            ><input type="password" id="newpin" placeholder="New PIN"
+          /></label>
+          <label for="confirmpin"
+            ><input
+              type="password"
+              id="confirmpin"
+              placeholder="Confirm New PIN"
+          /></label>
+          <br />
+          <button id="savePinButton">Save PIN</button>
+        </section>
+      </div>
+      <div id="delete account">
+        <h4>Delete account</h4>
+        <img src="image/trash.png" alt="delete account" width="50" />
+        <button id="deleteAccountButton">Delete Account</button>
+      </div>
+
+      <!--Pop up for turning notifications on -->
+      <div class="popup" id="notificationsPopup">
+        <h4>Waddle will be sending you notifications</h4>
+        <button id="ok">OK</button>
+      </div>
+      <!--Pop up for turning notifications off -->
+      <div class="popup" id="notificationsOffPopup">
+        <h4>Waddle will stop sending you notifications</h4>
+        <button id="ok">OK</button>
+      </div>
+      <!--Pop up for setting a reminder-->
+      <div class="popup" id="reminderPopup">
+        <h4>Waddle will remind you</h4>
+        <button id="ok">OK</button>
+      </div>
+      <!--Pop up when turning journal lock on -->
+      <div class="popup" id="journalLockOnPopup">
+        <h4>Waddle will protect your journal!</h4>
+        <button id="ok">OK</button>
+        <img src="image/penguin guard.png" alt="lock" width="50" />
+      </div>
+      <!--Pop up when turning journal lock off -->
+      <div class="popup" id="journalLockOffPopup">
+        <h4>Waddle is resting and your journal is unprotected</h4>
+        <button id="ok">OK</button>
+        <img src="image/penguin resting.png" alt="lock" width="100" />
+      </div>
+      <!--Pop up for change pin -->
+      <div class="popup" id="changePinPopup">
+        <h4>You have changed your PIN</h4>
+        <button id="ok">OK</button>
+      </div>
+      <!--Pop up for delete account -->
+      <div class="popup" id="deleteAccountPopup">
+        <h4>Are you sure you want to say goodbye to Waddle?</h4>
+        <p>
+          Deleting your account will remove your profile and saved information
+        </p>
+        <button id="confirmDeleteButton">Yes, Delete Account</button>
+        <button id="cancelDeleteButton">Cancel</button>
+      </div>
+    </main>
+  </body>
+</html>
