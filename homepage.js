@@ -92,7 +92,6 @@ function saveMood() {
   updateEntryCount();
 }
 
-// SAVE JOURNAL ENTRY
 function saveJournal() {
   let mood = document.getElementById("journalMood").value;
 

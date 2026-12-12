@@ -54,7 +54,7 @@ main {
   justify-content: space-between;
   align-items: flex-end;
   padding: 0 25px;
-  margin-bottom: -55px; /* E ul pinguinin që pjesa e poshtme të hyjë përmas kutisë */
+  margin-bottom: -55px;
 }
 
 .journal-top h1 {
@@ -70,7 +70,7 @@ main {
   width: 150px;
   height: auto;
   position: relative;
-  z-index: 1; /* Rri mbrapa kutisë së bardhë */
+  z-index: 1;
 }
 
 .journal-box {
@@ -79,7 +79,7 @@ main {
   padding: 28px;
   box-shadow: 0 12px 30px rgba(114, 92, 196, 0.12);
   position: relative;
-  z-index: 2; /* Rri përpara pinguinit */
+  z-index: 2;
 }
 
 .journal-box textarea {
