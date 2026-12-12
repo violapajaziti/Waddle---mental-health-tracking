@@ -1,3 +1,4 @@
+
 * {
   margin: 0;
   padding: 0;
@@ -11,16 +12,12 @@ body {
   color: #2b235a;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  position: relative;
   overflow-x: hidden;
 }
 
 .back-btn {
-  position: absolute;
-  top: 25px;
-  left: 30px;
+  align-self: flex-start;
+  margin: 20px 0 0 30px;
   text-decoration: none;
   color: #7c5cc4;
   font-weight: bold;
@@ -37,7 +34,8 @@ body {
 main {
   width: 100%;
   max-width: 900px;
-  padding: 40px 20px;
+  margin: auto;
+  padding: 25px 20px 40px;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -94,15 +92,17 @@ main {
   color: #2b235a;
 }
 
-.journal-actions {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  width: 100%;
+.journal-box textarea::placeholder {
+  color: #aaa1c7;
 }
 
-.save-btn {
-  margin-left: auto;
+.journal-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #ece6ff;
 }
 
 .read-link {
@@ -124,14 +124,48 @@ main {
   border-radius: 20px;
   font-size: 16px;
   font-weight: bold;
-}
-
-.journal-actions {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-
-.save-btn {
   margin-left: auto;
 }
+
+.save-btn:hover {
+  background-color: #a2e09d;
+}
+
+@media (max-width: 820px) {
+  .journal-top h1 {
+    font-size: 22px;
+  }
+
+  .peeking-penguin {
+    width: 120px;
+  }
+}
+
+@media (max-width: 500px) {
+  .back-btn {
+    margin-left: 15px;
+  }
+
+  .journal-top {
+    padding: 0 10px;
+  }
+
+  .journal-top h1 {
+    font-size: 19px;
+    padding-bottom: 55px;
+  }
+
+  .peeking-penguin {
+    width: 95px;
+  }
+
+  .journal-box {
+    padding: 20px;
+  }
+
+  .journal-box textarea {
+    height: 250px;
+  }
+}
+
+
