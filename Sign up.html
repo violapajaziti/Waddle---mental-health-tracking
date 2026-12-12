@@ -1,43 +1,36 @@
 <!doctype html>
-<html lang="en">
+<html>
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sign up</title>
+    <title>Sign Up - Waddle</title>
     <link rel="stylesheet" href="Signup.css" />
   </head>
-
   <body>
     <div class="wrapper">
-      <h1>Sign up</h1>
+      <h1>Create Account</h1>
 
-      <form action="HOMEPAGE.html" method="get">
+      <form id="signupForm">
         <div>
-          <input
-            type="text"
-            name="firstname-input"
-            placeholder="First name"
-            required
-          />
+          <input type="text" placeholder="Full Name" required />
         </div>
 
         <div>
-          <input type="email" name="email-input" placeholder="Email" required />
+          <input type="email" placeholder="Email" required />
         </div>
 
         <div>
-          <input
-            type="password"
-            name="password-input"
-            placeholder="Password"
-            required
-          />
+          <input type="password" placeholder="Password" required />
         </div>
 
-        <button type="submit">Signup</button>
+        <div>
+          <input type="password" placeholder="Confirm Password" required />
+        </div>
+
+        <button type="submit">Sign Up</button>
       </form>
 
-      <p>Already have an account? <a href="login.html">Login</a></p>
+      <p>Already have an account? <a href="login.html">Log In</a></p>
     </div>
+
+    <script src="signup.js"></script>
   </body>
 </html>

@@ -28,7 +28,7 @@ body {
 }
 
 .welcome-page img {
-  width: 250px;
+  width: 330px;
   max-width: 100%;
   margin-bottom: 20px;
 }
@@ -45,13 +45,8 @@ body {
   margin-bottom: 30px;
 }
 
-.welcome-page a {
-  text-decoration: none;
-  width: 220px;
-}
-
 .welcome-page button {
-  width: 100%;
+  width: 220px;
   padding: 14px;
   border: none;
   border-radius: 25px;
@@ -60,10 +55,8 @@ body {
   font-size: 17px;
   font-weight: bold;
   cursor: pointer;
-  transition: 0.2s;
 }
 
 .welcome-page button:hover {
   background-color: #9476ce;
-  transform: translateY(-3px);
 }
