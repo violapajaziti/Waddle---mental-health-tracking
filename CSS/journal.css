@@ -96,11 +96,13 @@ main {
 
 .journal-actions {
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  margin-top: 15px;
-  padding-top: 15px;
-  border-top: 1px solid #ece6ff;
+  justify-content: space-between;
+  width: 100%;
+}
+
+.save-btn {
+  margin-left: auto;
 }
 
 .read-link {
@@ -124,6 +126,12 @@ main {
   font-weight: bold;
 }
 
-.save-btn:hover {
-  background-color: #a2e09d;
+.journal-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.save-btn {
+  margin-left: auto;
 }
