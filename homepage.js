@@ -1,4 +1,3 @@
-// GET HTML ELEMENTS
 let selectedMood = "";
 let selectedEmoji = "";
 
@@ -10,9 +9,8 @@ const emojis = {
   Anxious: "😟",
 };
 
-// CHANGE BETWEEN PAGES
 function showPage(pageName, button) {
-  let pages = document.querySelectorAll(".page");
+  const pages = document.querySelectorAll(".page");
 
   pages.forEach(function (page) {
     page.classList.remove("active-page");
@@ -20,7 +18,7 @@ function showPage(pageName, button) {
 
   document.getElementById(pageName).classList.add("active-page");
 
-  let buttons = document.querySelectorAll(".nav-btn");
+  const buttons = document.querySelectorAll(".nav-btn");
 
   buttons.forEach(function (btn) {
     btn.classList.remove("active");
@@ -37,12 +35,11 @@ function showPage(pageName, button) {
   }
 }
 
-// SELECT MOOD ON HOMEPAGE
 function selectMood(mood, emoji, button) {
   selectedMood = mood;
   selectedEmoji = emoji;
 
-  let moodButtons = document.querySelectorAll(".mood");
+  const moodButtons = document.querySelectorAll(".mood");
 
   moodButtons.forEach(function (btn) {
     btn.classList.remove("selected");
@@ -53,7 +50,6 @@ function selectMood(mood, emoji, button) {
   document.getElementById("homePenguin").innerText = emoji;
 }
 
-// SAVE MOOD
 function saveMood() {
   if (selectedMood === "") {
     document.getElementById("moodMessage").innerText =
@@ -61,11 +57,11 @@ function saveMood() {
     return;
   }
 
-  let moods = JSON.parse(localStorage.getItem("moods")) || [];
+  const moods = JSON.parse(localStorage.getItem("moods")) || [];
 
-  let today = new Date().toLocaleDateString();
+  const today = new Date().toLocaleDateString();
 
-  let newMood = {
+  const newMood = {
     mood: selectedMood,
     emoji: selectedEmoji,
     date: today,
@@ -81,7 +77,7 @@ function saveMood() {
   selectedMood = "";
   selectedEmoji = "";
 
-  let moodButtons = document.querySelectorAll(".mood");
+  const moodButtons = document.querySelectorAll(".mood");
 
   moodButtons.forEach(function (btn) {
     btn.classList.remove("selected");
@@ -93,13 +89,10 @@ function saveMood() {
 }
 
 function saveJournal() {
-  let mood = document.getElementById("journalMood").value;
-
-  let text = document.getElementById("journalText").value;
-
-  let checkboxes = document.querySelectorAll(".activities input:checked");
-
-  let activities = [];
+  const mood = document.getElementById("journalMood").value;
+  const text = document.getElementById("journalText").value;
+  const checkboxes = document.querySelectorAll(".activities input:checked");
+  const activities = [];
 
   checkboxes.forEach(function (box) {
     activities.push(box.value);
@@ -111,9 +104,9 @@ function saveJournal() {
     return;
   }
 
-  let entries = JSON.parse(localStorage.getItem("entries")) || [];
+  const entries = JSON.parse(localStorage.getItem("entries")) || [];
 
-  let newEntry = {
+  const newEntry = {
     mood: mood,
     emoji: emojis[mood],
     text: text,
@@ -137,11 +130,9 @@ function saveJournal() {
   updateEntryCount();
 }
 
-// DISPLAY JOURNAL ENTRIES
 function displayEntries() {
-  let entries = JSON.parse(localStorage.getItem("entries")) || [];
-
-  let historyList = document.getElementById("historyList");
+  const entries = JSON.parse(localStorage.getItem("entries")) || [];
+  const historyList = document.getElementById("historyList");
 
   document.getElementById("totalEntries").innerText = entries.length;
 
@@ -157,21 +148,18 @@ function displayEntries() {
     .slice()
     .reverse()
     .forEach(function (entry) {
-      let card = document.createElement("div");
-
+      const card = document.createElement("div");
       card.className = "history-entry";
 
-      let information = document.createElement("div");
-
-      let heading = document.createElement("strong");
+      const information = document.createElement("div");
+      const heading = document.createElement("strong");
 
       heading.innerText = entry.emoji + " " + entry.mood + " - " + entry.date;
 
-      let description = document.createElement("p");
-
+      const description = document.createElement("p");
       description.innerText = entry.text;
 
-      let activities = document.createElement("p");
+      const activities = document.createElement("p");
 
       activities.innerText =
         "Activities: " +
@@ -184,25 +172,20 @@ function displayEntries() {
       information.appendChild(activities);
 
       card.appendChild(information);
-
       historyList.appendChild(card);
     });
 }
 
-// UPDATE HOMEPAGE ENTRY COUNT
 function updateEntryCount() {
-  let entries = JSON.parse(localStorage.getItem("entries")) || [];
-
-  let moods = JSON.parse(localStorage.getItem("moods")) || [];
-
-  let total = entries.length + moods.length;
+  const entries = JSON.parse(localStorage.getItem("entries")) || [];
+  const moods = JSON.parse(localStorage.getItem("moods")) || [];
+  const total = entries.length + moods.length;
 
   document.getElementById("entryCount").innerText = total + " moments saved";
 }
 
-// SHOW TODAY'S DATE
 function showDate() {
-  let today = new Date();
+  const today = new Date();
 
   document.getElementById("todayDate").innerText = today.toLocaleDateString(
     "en-US",
@@ -214,7 +197,6 @@ function showDate() {
   );
 }
 
-// INITIALIZE WEBSITE
 showDate();
 updateEntryCount();
 displayEntries();
