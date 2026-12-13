@@ -4,55 +4,81 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Calming technique</title>
+    <link rel="stylesheet" href="../CSS/calmingTechnique.css" />
   </head>
   <body>
     <header>
       <nav>
-        <img src="../image/waddle logo.png" alt="logo" width="180" />
-        <a href="editProfile.html"
-          ><img src="../image/pengu_user.png" alt="user" width="70"
-        /></a>
-        <a href="Insight.html"
-          ><img src="../image/brain.png" alt="mood" width="80"
-        /></a>
-        <a href="HOMEPAGE.html"
-          ><img src="../image/home 1.png" alt="home" width="50"
-        /></a>
-        <a href="Journal.html"
-          ><img src="../image/sketchbook 1.png" alt="journal" width="50" />
+        <a href="HOMEPAGE.html" class="logo-link">
+          <img src="../image/waddle logo.png" alt="logo" class="logo-img" />
         </a>
-        <a href="profile.html"
-          ><img src="../image/user 1.png" alt="user page" width="50"
-        /></a>
-        <a href="settings.html"
-          ><img src="../image/settings.png" alt="settings" width="50"
-        /></a>
+
+        <div class="nav-icons">
+          <a href="HOMEPAGE.html" class="nav-icon-btn" title="Home">
+            <img src="../image/home 1.png" alt="home" />
+          </a>
+
+          <a href="Journal.html" class="nav-icon-btn" title="Journal">
+            <img src="../image/sketchbook 1.png" alt="journal" />
+          </a>
+
+          <a
+            href="Insight.html"
+            class="nav-icon-btn"
+            id="insight-btn"
+            title="Mood / Insights"
+          >
+            <img src="../image/brain.png" alt="mood" />
+          </a>
+
+          <a href="profile.html" class="nav-icon-btn" title="Profile">
+            <img src="../image/user 1.png" alt="user page" />
+          </a>
+
+          <a href="settings.html" class="nav-icon-btn" title="Settings">
+            <img src="../image/settings.png" alt="settings" />
+          </a>
+
+          <a
+            href="editProfile.html"
+            class="nav-icon-btn user-avatar"
+            title="Edit Profile"
+          >
+            <img src="../image/pengu_user.png" alt="user" />
+          </a>
+        </div>
       </nav>
     </header>
-    <a href="Insight.html">
-      <button alt="back">Back</button>
+    <a href="calmWithWaddle.html">
+      <button alt="back" id="back-btn">Back</button>
     </a>
-    <h1>Calming Technique</h1>
-    <h2>Cloud Pause</h2>
-    <h3>
-      Imagine you are a cloud floating in the sky. You can see the world below
-      you, and you feel calm and relaxed as you drift along with the wind. Tell
-      me friend:
-    </h3>
-    <img
-      id="penguincloud"
-      src="../image/penguin with clouds.png"
-      alt="cloud"
-      width="350"
-    />
+    <div class="h">
+      <h1>Calming Technique</h1>
+      <h2>Cloud Pause</h2>
 
-    <ul>
-      <li>5 things you see</li>
-      <li>4 things you feel</li>
-      <li>3 things you hear</li>
-      <li>2 things you smell</li>
-      <li>1 thing you taste</li>
-    </ul>
+      <h3 class="right">
+        Imagine you are a cloud floating in the sky. You can see the world below
+        you, and you feel calm and relaxed as you drift along with the wind.
+        Tell me friend:
+      </h3>
+    </div>
+    <main>
+      <img
+        id="penguincloud"
+        src="../image/penguin with clouds.png"
+        alt="cloud"
+        class="penguin"
+        width="350"
+      />
+
+      <ul class="right">
+        <li>5 things you see</li>
+        <li>4 things you feel</li>
+        <li>3 things you hear</li>
+        <li>2 things you smell</li>
+        <li>1 thing you taste</li>
+      </ul>
+    </main>
   </body>
   <footer>
     <p>&copy; 2026 Waddle. All rights reserved.</p>

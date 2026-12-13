@@ -171,6 +171,9 @@ h2 {
   height: 260px;
 }
 
+a {
+  text-decoration: none;
+}
 main {
   position: relative;
   align-items: center;
