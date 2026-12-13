@@ -52,13 +52,6 @@ nav {
   transition: 0.2s ease;
 }
 
-#insight-btn {
-  background-color: #e2d8ff;
-}
-#insight-btn:hover {
-  background-color: rgba(255, 255, 255, 0.72);
-  transform: translateY(-2px);
-}
 .nav-icon-btn:hover {
   background-color: #dcd4ff;
   transform: translateY(-2px);
