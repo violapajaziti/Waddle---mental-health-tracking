@@ -4,45 +4,81 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Profile</title>
+    <link rel="stylesheet" href="../CSS/profile.css" />
   </head>
   <body>
     <header>
-        <nav>
-            <img src="../image/waddle logo.png" alt="logo" width="180" />
-            <a href="editProfile.html"><img src="../image//pengu_user.png" alt="user" width="70"/></a>
-            <a href="Insight.html"><img src="../image//brain.png" alt="mood" width="80"/></a>
-            <a href="HOMEPAGE.html"><img src="../image//home 1.png" alt="home" width="50"/></a>
-            <a href="Journal.html"><img src="../image//sketchbook 1.png" alt="journal" width="50" /></a>
-            <a href="profile.html"><img src="../image//user 1.png" alt="user page" width="50"/></a>
-            <a href="settings.html"><img src="../image//settings.png" alt="settings" width="50"/></a>
-        </nav>
+      <nav>
+        <a href="HOMEPAGE.html" class="logo-link">
+          <img src="../image/waddle logo.png" alt="logo" class="logo-img" />
+        </a>
+
+        <div class="nav-icons">
+          <a href="HOMEPAGE.html" class="nav-icon-btn" title="Home">
+            <img src="../image/home 1.png" alt="home" />
+          </a>
+
+          <a href="Journal.html" class="nav-icon-btn" title="Journal">
+            <img src="../image/sketchbook 1.png" alt="journal" />
+          </a>
+
+          <a
+            href="Insight.html"
+            class="nav-icon-btn"
+            id="insight-btn"
+            title="Mood / Insights"
+          >
+            <img src="../image/brain.png" alt="mood" />
+          </a>
+
+          <a href="profile.html" class="nav-icon-btn" title="Profile">
+            <img src="../image/user 1.png" alt="user page" />
+          </a>
+
+          <a href="settings.html" class="nav-icon-btn" title="Settings">
+            <img src="../image/settings.png" alt="settings" />
+          </a>
+
+          <a
+            href="editProfile.html"
+            class="nav-icon-btn user-avatar"
+            title="Edit Profile"
+          >
+            <img src="../image/pengu_user.png" alt="user" />
+          </a>
+        </div>
+      </nav>
     </header>
 
     <main>
-        <img src="../image//pengu_user.png" alt="user" width="70" />
+      <div class="user">
+        <img src="../image//pengu_user.png" alt="user" />
         <h3>pengu_user</h3>
         <h4>ID:0123456</h4>
-    
+      </div>
+      <div class="container">
         <div id="achievements">
-            <img src="../image/achievements.png" alt="achievements" width="50" />
-            <h4>Achievements</h4>
+          <img src="../image/achievements.png" alt="achievements" />
+          <h4>Achievements</h4>
         </div>
         <div id="settings">
-            <img src="../image/settings2.png" alt="settings" width="50" />
-            <h4>Settings</h4>
+          <img src="../image/settings2.png" alt="settings" />
+          <h4>Settings</h4>
         </div>
         <div id="editProfile">
-            <img src="../image/edit profile.png" alt="edit profile" width="50" />
-            <h4>Edit Profile</h4>
+          <img src="../image/edit profile.png" alt="edit profile" />
+          <h4>Edit Profile</h4>
         </div>
         <div id="help">
-            <img src="../image/help.png" alt="help" width="50" />
-            <h4>Help</h4>
+          <img src="../image/help.png" alt="help" />
+          <h4>Help</h4>
         </div>
-        <button id="logout">Log out</button>
+        <a href="firstpage.html"><button id="logout">Log out</button></a>
+      </div>
     </main>
 
     <footer>
-        <p>&copy; 2026 Waddle. All rights reserved.</p>
+      <p>&copy; 2026 Waddle. All rights reserved.</p>
+    </footer>
   </body>
 </html>

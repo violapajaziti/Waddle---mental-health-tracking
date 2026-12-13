@@ -4,52 +4,75 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Playful Waddle</title>
+    <link rel="stylesheet" href="../CSS/playfulWaddle.css" />
   </head>
   <body>
     <header>
       <nav>
-        <img src="../image/waddle logo.png" alt="logo" width="180" />
-        <a href="editProfile.html"
-          ><img src="../image//pengu_user.png" alt="user" width="70"
-        /></a>
-        <a href="Insight.html"
-          ><img src="../image//brain.png" alt="mood" width="80"
-        /></a>
-        <a href="HOMEPAGE.html"
-          ><img src="../image//home 1.png" alt="home" width="50"
-        /></a>
-        <a href="Journal.html"
-          ><img src="../image//sketchbook 1.png" alt="journal" width="50" />
+        <a href="HOMEPAGE.html" class="logo-link">
+          <img src="../image/waddle logo.png" alt="logo" class="logo-img" />
         </a>
-        <a href="profile.html"
-          ><img src="../image//user 1.png" alt="user page" width="50"
-        /></a>
-        <a href="settings.html"
-          ><img src="../image//settings.png" alt="settings" width="50"
-        /></a>
+
+        <div class="nav-icons">
+          <a href="HOMEPAGE.html" class="nav-icon-btn" title="Home">
+            <img src="../image/home 1.png" alt="home" />
+          </a>
+
+          <a href="Journal.html" class="nav-icon-btn" title="Journal">
+            <img src="../image/sketchbook 1.png" alt="journal" />
+          </a>
+
+          <a
+            href="Insight.html"
+            class="nav-icon-btn"
+            id="insight-btn"
+            title="Mood / Insights"
+          >
+            <img src="../image/brain.png" alt="mood" />
+          </a>
+
+          <a href="profile.html" class="nav-icon-btn" title="Profile">
+            <img src="../image/user 1.png" alt="user page" />
+          </a>
+
+          <a href="settings.html" class="nav-icon-btn" title="Settings">
+            <img src="../image/settings.png" alt="settings" />
+          </a>
+
+          <a
+            href="editProfile.html"
+            class="nav-icon-btn user-avatar"
+            title="Edit Profile"
+          >
+            <img src="../image/pengu_user.png" alt="user" />
+          </a>
+        </div>
       </nav>
     </header>
     <a href="calmWithWaddle.html">
-      <button alt="back">Back</button>
+      <button alt="back" class="back-btn">Back</button>
     </a>
-    <h1>Playful Waddle</h1>
-    <h2>Glide Into Joy</h2>
-
-    <p>
-      Life doesn’t always have to be so serious! Sometimes all you need is some
-      silliness. <br />This is your space to pause, laugh and let whimsy lighten
-      your mood. Now let’s imagine gliding on across the ice. <br />Feel the
-      cold air brushing past your cheeks. <br />In this moment, you’re
-      weightless, carefree and full of joy.
-    </p>
-    <img
-      id="penguinplay"
-      src="../image//penguin in ice.png"
-      alt="penguin in ice"
-      width="550"
-    />
+    <div class="h">
+      <h1>Playful Waddle</h1>
+      <h2>Glide Into Joy</h2>
+    </div>
+    <main>
+      <p class="paragraph">
+        Life doesn’t always have to be so serious! Sometimes all you need is
+        some silliness. This is your space to pause, laugh and let whimsy
+        lighten your mood. Now let’s imagine gliding on across the ice. Feel the
+        cold air brushing past your cheeks. In this moment, you’re weightless,
+        carefree and full of joy.
+      </p>
+      <img
+        class="penguin"
+        src="../image//penguin in ice.png"
+        alt="penguin in ice"
+        width="550"
+      />
+    </main>
+    <footer>
+      <p>&copy; 2026 Waddle. All rights reserved.</p>
+    </footer>
   </body>
-  <footer>
-    <p>&copy; 2026 Waddle. All rights reserved.</p>
-  </footer>
 </html>
