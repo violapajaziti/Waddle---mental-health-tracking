@@ -7,14 +7,13 @@
 
 body {
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
   background: linear-gradient(135deg, #c9e8ff 0%, #dce6ff 50%, #e7dcff 100%);
   color: #2c2559;
+  display: flex;
+  flex-direction: column;
   overflow-x: hidden;
 }
 
-/* Header & Navbar */
 header {
   background-color: rgba(255, 255, 255, 0.55);
   padding: 12px 6%;
@@ -42,8 +41,8 @@ nav {
 }
 
 .nav-icon-btn {
-  width: 50px;
-  height: 50px;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -52,30 +51,28 @@ nav {
   transition: 0.2s ease;
 }
 
-#insight-btn {
-  background-color: rgba(255, 255, 255, 0.72);
-}
-#insight-btn:hover {
-  background-color: #dcd4ff;
-  transform: translateY(-2px);
-}
 .nav-icon-btn:hover {
   background-color: #dcd4ff;
   transform: translateY(-2px);
 }
 
 .nav-icon-btn img {
-  width: 30px;
-  height: 30px;
+  width: 26px;
+  height: 26px;
   object-fit: contain;
 }
 
+.nav-icon-btn.user-avatar {
+  background-color: #e2d8ff;
+}
+
 .nav-icon-btn.user-avatar img {
-  width: 60px;
-  height: 60px;
+  width: 30px;
+  height: 30px;
   border-radius: 50%;
   object-fit: cover;
 }
+
 header {
   position: relative;
   z-index: 100;
@@ -197,10 +194,14 @@ main #achievements img {
 h4 {
   text-align: center;
 }
+a {
+  text-decoration: none;
+}
 footer {
   text-align: center;
   padding: 8px;
   font-size: 0.8rem;
+  background-color: rgba(255, 255, 255, 0.45);
   color: #5e5882;
   flex-shrink: 0;
 }
