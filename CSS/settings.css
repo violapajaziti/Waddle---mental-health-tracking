@@ -99,7 +99,7 @@ h1 {
   text-align: center;
 }
 
-#back-btn {
+.back-btn {
   align-self: flex-start;
   margin: 20px 0 0 30px;
   text-decoration: none;
@@ -111,7 +111,7 @@ h1 {
   border-radius: 20px;
 }
 
-#back-btn:hover {
+.back-btn:hover {
   background-color: #7c5cc4;
   color: white;
 }
@@ -132,7 +132,7 @@ h1 {
 #notifications h4 {
   font-size: 20px;
   margin: 0;
-  white-space: nowarp;
+  white-space: nowrap;
 }
 
 #notificationButton {
@@ -362,7 +362,7 @@ h1 {
   display: block;
 }
 
-#nlockPinButton.is-on .button-off {
+#lockPinButton.is-on .button-off {
   display: none;
 }
 
@@ -405,7 +405,15 @@ h1 {
   flex-direction: column;
   width: 100%;
 }
+#lock-pin:not(.is-on) #jurnal-lockpin {
+  display: none;
+}
 
+#lock-pin.is-on #jurnal-lockpin {
+  display: block;
+  align-self: center;
+  margin-top: 5px;
+}
 #change-pin {
   display: flex;
   flex-direction: row;
@@ -461,7 +469,7 @@ h1 {
   border-color: #725cc4;
 }
 
-#savePinButton {
+.savePinButton {
   width: fit-content;
   align-self: center;
   margin: 10px auto 0;
@@ -473,9 +481,16 @@ h1 {
   cursor: pointer;
 }
 
-#savePinButton:hover {
+.savePinButton:hover {
   background-color: #7c5cc4;
   color: white;
+}
+
+#savePinPopup {
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "title"
+    "btns";
 }
 
 #delete-account {
@@ -525,29 +540,70 @@ h1 {
 #delete-account a button {
   margin: 0;
 }
+
+#deleteAccountPopup {
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "title"
+    "text"
+    "btns";
+}
+
+#deleteAccountPopup #delete-account {
+  grid-area: btns;
+  justify-self: end;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 9px 18px;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #ffffff;
+  background-color: #d94350;
+  border: 2px solid #d94350;
+  border-radius: 20px;
+  box-shadow: none;
+  cursor: pointer;
+}
+
+#deleteAccountPopup #delete-account:hover {
+  background-color: #ffffff;
+  color: #d94350;
+}
+
+#deleteAccountPopup #cancelDeleteButton {
+  grid-area: btns;
+  justify-self: start;
+}
 .popup {
   position: fixed;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  z-index: 1000;
+  z-index: 1001;
 
   display: none;
   grid-template-columns: 1fr auto;
+  grid-template-rows: auto auto auto;
   grid-template-areas:
     "title image"
-    "text  image"
-    "btns  image";
+    "text image"
+    "btns image";
+
   align-items: center;
   justify-items: center;
-  column-gap: 20px;
-  row-gap: 14px;
+  gap: 14px 20px;
 
-  width: min(90vw, 440px);
-  background-color: #ffffff;
-  padding: 28px 32px;
+  width: min(90vw, 520px);
+  padding: 30px;
+  background-color: white;
+  color: #2c2559;
   border-radius: 26px;
-  box-shadow: 0 14px 36px rgba(114, 92, 196, 0.18);
+  box-shadow: 0 14px 36px rgba(114, 92, 196, 0.25);
   box-sizing: border-box;
   text-align: center;
 }
@@ -556,13 +612,74 @@ h1 {
   display: grid;
 }
 
-.popup.active::before {
+body:has(.popup.active)::before {
   content: "";
   position: fixed;
   inset: 0;
-  z-index: -1;
-  background-color: rgba(45, 35, 85, 0.3);
-  backdrop-filter: blur(5px);
+  z-index: 1000;
+  background: rgba(45, 35, 85, 0.3);
+  backdrop-filter: blur(6px);
+}
+.popup h4 {
+  grid-area: title;
+  width: 100%;
+  font-size: 21px;
+  color: #2c2559;
+  margin: 0;
+  text-align: center;
+}
+
+.popup p {
+  grid-area: text;
+  width: 100%;
+  font-size: 15px;
+  color: #5e5882;
+  line-height: 1.5;
+  margin: 0;
+  text-align: center;
+}
+
+.popup img {
+  grid-area: image;
+  width: 130px;
+  height: auto;
+  object-fit: contain;
+}
+
+.popup button {
+  padding: 9px 18px;
+  border: 2px solid #7c5cc4;
+  border-radius: 20px;
+  background-color: #7c5cc4;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.popup button:hover {
+  background-color: white;
+  color: #7c5cc4;
+}
+
+.popup .ok-btn {
+  grid-area: btns;
+  justify-self: center;
+}
+
+.popup #confirmDeleteButton {
+  grid-area: btns;
+  justify-self: end;
+  background-color: #d94350;
+  border-color: #d94350;
+  color: white;
+}
+
+.popup #cancelDeleteButton {
+  grid-area: btns;
+  justify-self: start;
+  background-color: white;
+  color: #7c5cc4;
 }
 
 footer {

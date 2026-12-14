@@ -73,6 +73,23 @@ nav {
   object-fit: cover;
 }
 
+.back-btn {
+  align-self: flex-start;
+  margin: 20px 0 0 30px;
+  text-decoration: none;
+  color: #7c5cc4;
+  font-weight: bold;
+  font-size: 16px;
+  background-color: rgba(255, 255, 255, 0.75);
+  padding: 8px 18px;
+  border-radius: 20px;
+}
+
+.back-btn:hover {
+  background-color: #7c5cc4;
+  color: white;
+}
+
 main {
   width: 100%;
   max-width: 1150px;

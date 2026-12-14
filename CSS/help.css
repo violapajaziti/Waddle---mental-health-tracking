@@ -126,7 +126,7 @@ h1 {
   text-align: center;
 }
 
-#back-btn {
+.back-btn {
   align-self: flex-start;
   margin: 20px 0 0 30px;
   text-decoration: none;
@@ -138,7 +138,7 @@ h1 {
   border-radius: 20px;
 }
 
-#back-btn:hover {
+.back-btn:hover {
   background-color: #7c5cc4;
   color: white;
 }

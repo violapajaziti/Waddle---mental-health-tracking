@@ -6,5 +6,5 @@ loginBtn.addEventListener("click", function () {
 });
 
 signupBtn.addEventListener("click", function () {
-  window.location.href = "signup.html";
+  window.location.href = "Sign up.html";
 });
