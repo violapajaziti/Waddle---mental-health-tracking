@@ -86,47 +86,51 @@ main {
 }
 
 .timer {
-  display: flex;
-  justify-content: center;
+  width: 450px;
+  height: 300px;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: 100px 100px 50px;
+  justify-items: center;
   align-items: center;
 }
 
 #instructions {
-  position: relative;
-  top: -120px;
-}
-
-#start {
-  position: relative;
-  align-self: flex-start;
-  margin: 20px 0 0 30px;
-  color: #7c5cc4;
-  font-weight: bold;
-  font-size: 16px;
-  background-color: rgba(255, 255, 255, 0.75);
-  padding: 8px 18px;
-  border-radius: 20px;
-  top: 90px;
-  left: -457px;
-}
-
-#start:hover {
-  background-color: #7c5cc4;
-  color: white;
+  width: 450px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: static;
 }
 
 #countdown {
   display: flex;
   justify-content: center;
   align-items: center;
-  position: relative;
-  top: -20px;
-  right: 340px;
+  position: static;
   background-color: white;
   border-radius: 50%;
   width: 100px;
   height: 100px;
   border: 5px solid #7c5cc4;
+}
+
+#start {
+  position: static;
+  margin: 0;
+  color: #7c5cc4;
+  font-weight: bold;
+  font-size: 16px;
+  background-color: rgba(255, 255, 255, 0.75);
+  padding: 8px 18px;
+  border-radius: 20px;
+}
+
+#start:hover {
+  background-color: #7c5cc4;
+  color: white;
 }
 
 .h {
@@ -175,7 +179,8 @@ h2 {
   top: 30px;
   left: -30px;
   width: 250px;
-  height: 270px;
+  height: auto;
+  object-fit: contain;
 }
 
 footer {
