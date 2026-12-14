@@ -1,0 +1,244 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #c9e8ff 0%, #dce6ff 50%, #e7dcff 100%);
+  color: #2c2559;
+  display: flex;
+  flex-direction: column;
+  overflow-x: hidden;
+}
+
+header {
+  background-color: rgba(255, 255, 255, 0.55);
+  padding: 12px 6%;
+  box-shadow: 0 2px 15px rgba(107, 83, 196, 0.06);
+}
+
+nav {
+  max-width: 1150px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo-img {
+  width: 165px;
+  height: auto;
+  display: block;
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.nav-icon-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.72);
+  transition: 0.2s ease;
+}
+
+.nav-icon-btn:hover {
+  background-color: #dcd4ff;
+  transform: translateY(-2px);
+}
+
+.nav-icon-btn img {
+  width: 26px;
+  height: 26px;
+  object-fit: contain;
+}
+
+.nav-icon-btn.user-avatar {
+  background-color: #e2d8ff;
+}
+
+.nav-icon-btn.user-avatar img {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+main {
+  flex: 3;
+  min-width: 0;
+  padding: 25px 0;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  align-items: center;
+  gap: 30px;
+}
+
+h1 {
+  flex: 1;
+  max-width: 1020px;
+  width: 100%;
+  margin: 0 auto;
+  font-size: 30px;
+  font-weight: bold;
+  color: #7c5cc4;
+  margin-bottom: 6px;
+  text-align: center;
+}
+
+#back-btn {
+  align-self: flex-start;
+  margin: 20px 0 0 30px;
+  text-decoration: none;
+  color: #7c5cc4;
+  font-weight: bold;
+  font-size: 16px;
+  background-color: rgba(255, 255, 255, 0.75);
+  padding: 8px 18px;
+  border-radius: 20px;
+}
+
+#back-btn:hover {
+  background-color: #7c5cc4;
+  color: white;
+}
+
+.container {
+  width: 650px;
+  max-width: 100%;
+  background-color: rgba(255, 255, 255, 0.75);
+  padding: 28px 32px;
+  border-radius: 26px;
+  box-shadow: 0 8px 24px rgba(114, 92, 196, 0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  transform: translateX(-220px);
+}
+
+.container h4 {
+  width: 100%;
+  max-width: 420px;
+  text-align: center;
+  margin-top: 6px;
+}
+
+.container label {
+  width: 100%;
+  max-width: 420px;
+}
+
+.container input {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid #d5c9f7;
+  background-color: #ffffff;
+  color: #2c2559;
+}
+
+main > img[alt="penguin editing"] {
+  position: absolute;
+  width: 180px;
+  height: 260px;
+  right: 250px;
+  top: 250px;
+}
+
+#saveChanges {
+  width: 100%;
+  max-width: 420px;
+  margin-top: 8px;
+  padding: 10px 18px;
+  border-radius: 14px;
+  border: none;
+  background-color: white;
+  color: #7c5cc4;
+  border: 2px solid #7c5cc4;
+  cursor: pointer;
+}
+
+#saveChanges:hover {
+  background-color: #7c5cc4;
+  color: white;
+  font-weight: bold;
+}
+
+.popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1000;
+
+  display: none;
+  grid-template-columns: 1fr auto;
+  grid-template-areas:
+    "title image"
+    "text  image"
+    "btns  image";
+  align-items: center;
+  justify-items: center;
+  column-gap: 20px;
+  row-gap: 14px;
+
+  width: min(90vw, 440px);
+  background-color: #ffffff;
+  padding: 28px 32px;
+  border-radius: 26px;
+  box-shadow: 0 14px 36px rgba(114, 92, 196, 0.18);
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.popup.active {
+  display: grid;
+}
+
+.popup.active::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-color: rgba(45, 35, 85, 0.3);
+  backdrop-filter: blur(5px);
+}
+
+footer {
+  text-align: center;
+  padding: 12px;
+  font-size: 0.8rem;
+  background-color: rgba(255, 255, 255, 0.45);
+  color: #5e5882;
+  flex-shrink: 0;
+}
+
+@media (max-width: 820px) {
+  main {
+    padding: 0 15px;
+  }
+
+  #notifications,
+  #reminder,
+  #lock-pin,
+  #change-pin,
+  #delete-account {
+    justify-content: center;
+    text-align: center;
+  }
+
+  #reminderDays {
+    justify-content: center;
+  }
+}

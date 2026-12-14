@@ -4,73 +4,96 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Edit Profile</title>
+    <link rel="stylesheet" href="../CSS/editProfile.css" />
   </head>
   <body>
     <header>
       <nav>
-        <img src="../image/waddle logo.png" alt="logo" width="180" />
-        <a href="editProfile.html"
-          ><img src="../image/pengu_user.png" alt="user" width="70"
-        /></a>
-        <a href="Insight.html"
-          ><img src="../image/brain.png" alt="mood" width="80"
-        /></a>
-        <a href="HOMEPAGE.html"
-          ><img src="../image/home 1.png" alt="home" width="50"
-        /></a>
-        <a href="Journal.html"
-          ><img src="../image/sketchbook 1.png" alt="journal" width="50" />
+        <a href="HOMEPAGE.html" class="logo-link">
+          <img src="../image/waddle logo.png" alt="logo" class="logo-img" />
         </a>
-        <a href="profile.html"
-          ><img src="../image/user 1.png" alt="user page" width="50"
-        /></a>
-        <a href="settings.html"
-          ><img src="../image/settings.png" alt="settings" width="50"
-        /></a>
+
+        <div class="nav-icons">
+          <a href="HOMEPAGE.html" class="nav-icon-btn" title="Home">
+            <img src="../image/home 1.png" alt="home" />
+          </a>
+
+          <a href="Journal.html" class="nav-icon-btn" title="Journal">
+            <img src="../image/sketchbook 1.png" alt="journal" />
+          </a>
+
+          <a
+            href="Insight.html"
+            class="nav-icon-btn"
+            id="insight-btn"
+            title="Mood / Insights"
+          >
+            <img src="../image/brain.png" alt="mood" />
+          </a>
+
+          <a href="profile.html" class="nav-icon-btn" title="Profile">
+            <img src="../image/user 1.png" alt="user page" />
+          </a>
+
+          <a href="settings.html" class="nav-icon-btn" title="Settings">
+            <img src="../image/settings.png" alt="settings" />
+          </a>
+
+          <a
+            href="editProfile.html"
+            class="nav-icon-btn user-avatar"
+            title="Edit Profile"
+          >
+            <img src="../image/pengu_user.png" alt="user" />
+          </a>
+        </div>
       </nav>
     </header>
     <a href="profile.html">
-      <button id="backButton" alt="back">Back</button>
+      <button alt="back" id="back-btn">Back</button>
     </a>
     <main>
-      <img src="../image/edit profile.png" alt="edit profile" width="70" />
       <h1>Edit Profile</h1>
-      <img src="../image/photo edit.png" alt="user" width="100" />
-      <h4>Change your username:</h4>
-      <label for="username"
-        ><input
-          type="text"
-          id="username"
-          placeholder="This is what Waddle will call you"
-      /></label>
-      <h4>Status line:</h4>
-      <label for="status"
-        ><input
-          type="text"
-          id="status"
-          placeholder="E.g., 'I'm feeling great today!'"
-      /></label>
-      <h4>Change your password:</h4>
-      <label for="currentPassword"
-        ><input
-          type="password"
-          id="currentPassword"
-          placeholder="Current Password"
-      /></label>
-      <label for="newPassword"
-        ><input type="password" id="newPassword" placeholder="New Password"
-      /></label>
-      <label for="confirmPassword"
-        ><input
-          type="password"
-          id="confirmPassword"
-          placeholder="Confirm New Password"
-      /></label>
-      <button id="saveChanges">Save Changes</button>
+      <div class="container">
+        <img src="../image/photo edit.png" alt="user" width="100" />
+        <h4>Change your username:</h4>
+        <label for="username"
+          ><input
+            type="text"
+            id="username"
+            placeholder="This is what Waddle will call you"
+        /></label>
+        <h4>Status line:</h4>
+        <label for="status"
+          ><input
+            type="text"
+            id="status"
+            placeholder="E.g., 'I'm feeling great today!'"
+        /></label>
+        <h4>Change your password:</h4>
+        <label for="currentPassword"
+          ><input
+            type="password"
+            id="currentPassword"
+            placeholder="Current Password"
+        /></label>
+        <label for="newPassword"
+          ><input type="password" id="newPassword" placeholder="New Password"
+        /></label>
+        <label for="confirmPassword"
+          ><input
+            type="password"
+            id="confirmPassword"
+            placeholder="Confirm New Password"
+        /></label>
+
+        <button id="saveChanges">Save Changes</button>
+      </div>
       <img
         src="../image/penguin editing.png"
         alt="penguin editing"
         width="100"
+        class="penguin"
       />
     </main>
 
