@@ -180,24 +180,26 @@ main > img[alt="penguin editing"] {
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
-  z-index: 1000;
+  z-index: 1001;
 
   display: none;
   grid-template-columns: 1fr auto;
+  grid-template-rows: auto auto auto;
   grid-template-areas:
     "title image"
-    "text  image"
-    "btns  image";
+    "text image"
+    "btns image";
+
   align-items: center;
   justify-items: center;
-  column-gap: 20px;
-  row-gap: 14px;
+  gap: 14px 20px;
 
-  width: min(90vw, 440px);
-  background-color: #ffffff;
-  padding: 28px 32px;
+  width: min(90vw, 520px);
+  padding: 30px;
+  background-color: white;
+  color: #2c2559;
   border-radius: 26px;
-  box-shadow: 0 14px 36px rgba(114, 92, 196, 0.18);
+  box-shadow: 0 14px 36px rgba(114, 92, 196, 0.25);
   box-sizing: border-box;
   text-align: center;
 }
@@ -206,13 +208,83 @@ main > img[alt="penguin editing"] {
   display: grid;
 }
 
-.popup.active::before {
+body:has(.popup.active)::before {
   content: "";
   position: fixed;
   inset: 0;
-  z-index: -1;
-  background-color: rgba(45, 35, 85, 0.3);
-  backdrop-filter: blur(5px);
+  z-index: 1000;
+  background: rgba(45, 35, 85, 0.3);
+  backdrop-filter: blur(6px);
+}
+.popup h4 {
+  grid-area: title;
+  width: 100%;
+  font-size: 21px;
+  color: #2c2559;
+  margin: 0;
+  text-align: center;
+}
+
+.popup p {
+  grid-area: text;
+  width: 100%;
+  font-size: 15px;
+  color: #5e5882;
+  line-height: 1.5;
+  margin: 0;
+  text-align: center;
+}
+
+.popup img {
+  grid-area: image;
+  width: 130px;
+  height: auto;
+  object-fit: contain;
+}
+
+.popup #save {
+  padding: 9px 18px;
+  border: 2px solid #7c5cc4;
+  border-radius: 20px;
+  background-color: #7c5cc4;
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.popup #save:hover {
+  background-color: white;
+  color: #7c5cc4;
+}
+
+.popup #cancel {
+  padding: 9px 18px;
+  border: 2px solid #7c5cc4;
+  border-radius: 20px;
+  background-color: white;
+  color: #7c5cc4;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.popup #cancel:hover {
+  background-color: #7c5cc4;
+  color: white;
+}
+
+.popup #save,
+.popup #cancel {
+  grid-area: btns;
+}
+
+.popup #save {
+  transform: translateX(-55px);
+}
+
+.popup #cancel {
+  transform: translateX(55px);
 }
 
 footer {
